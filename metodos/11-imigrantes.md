@@ -22,21 +22,6 @@ O nome mudou no caminho: Giovanni vira João, Schmidt vira Ximite. Faça a lista
 
 **Cartões de imigração**, do [Rio, 1900 a 1980](https://www.familysearch.org/search/collection/1932363), e [de São Paulo, 1902 a 1980](https://www.familysearch.org/search/collection/2140223). O cartão traz nascimento, pais e às vezes foto, mas hoje quase não dá para ver. A busca abre e esconde quase todo mundo, e a imagem diz "Imagem com restrição" (visto em 27/12/2026). Segundo a [comunidade do site](https://community.familysearch.org/en/discussion/comment/611531/), é por causa das regras de dados pessoais do Brasil. **Zero ali não quer dizer que Giuseppe Jatobá não veio.** Não gaste tempo: siga pelas listas de passageiros e pela hospedaria.
 
-### Italianos em São Paulo: achar pela mulher ou pelo filho no CISEI
-O [CISEI](https://www.ciseionline.it) é um centro de estudos de Gênova. Ele tem uma cópia dos dados da Hospedaria de Imigrantes de São Paulo. Serve quando você não sabe o nome do chefe da família: a lista do Museu da Imigração costuma mostrar só o chefe, e a do CISEI traz também crianças, cada uma com idade e data.
-
-1. Abra [ciseionline.it](https://www.ciseionline.it). Em **Archivio on line**, escreva o sobrenome em **Cognome** e, se quiser, o nome em **Nome**.
-2. Marque **Brasile** e clique em **Avvia la ricerca**.
-3. Leia a lista: nome, idade, data da viagem e lugar do registro. São 15 por página; **Successivi** passa para a próxima.
-4. Clique no ícone da coluna **Scheda**. A ficha traz o navio e, às vezes, a profissão e o grupo familiar.
-5. Com a data e o navio, ache a família na [matrícula da Hospedaria](https://www.museudaimigracao.org.br/acervo/registro-de-matricula) e confira na página do livro.
-
-**Exemplo inventado:** você só sabe que a avó Rita Imbuia chegou criança. No CISEI, "Imbuia" traz Rita, 4 anos, em 10/03/1895. No Museu, os Imbuia desse dia aparecem com o pai, Bento, chefe da família.
-
-**Quando engana:** o grupo familiar da ficha pode vir vazio ou só com o chefe. Muitos campos dizem "nd", sem dado, e o lugar de nascimento estava em branco nas fichas vistas. É transcrição, com nomes e idades mal lidos. O próprio site avisa que está em teste e que a ficha completa é para associados. Zero ali não prova que a pessoa não veio.
-
-Testado em 29/12/2026: um sobrenome italiano comum, com **Brasile** marcado, trouxe 2.586 nomes, entre eles crianças de 1 ano. Das duas fichas abertas na busca, uma tinha o grupo familiar vazio, e a outra, só o chefe.
-
 Procure também: carteira de estrangeiro, processo de naturalização (SIAN), habilitação de casamento (às vezes traz a certidão do país de origem), sociedade de socorros mútuos, igreja luterana ou ortodoxa, sinagoga, jornal na língua da colônia.
 
 **Naturalização no Império: procure no decreto.** Nos anos 1860, a Assembleia autorizava cartas de naturalização em decretos com dezenas de nomes. O título só cita o primeiro: "a Fulano, e outros". O texto traz nacionalidade, província e às vezes o ofício, como padre ou engenheiro.
@@ -85,6 +70,21 @@ Exemplo inventado: o índice manda Bento Jatobá para o livro 40, folha 118. A f
 Exemplo inventado: Rita aparece como "Curió" no casamento e "Corió" no batismo do filho. O óbito, de 1936, diz que era de Cremona, filha de João Curiol. O nascimento é de Rita Curiol, em 1874. *Engana* a idade, que erra por dois ou três anos, e quem declarou nem sempre sabia os nomes. O óbito sozinho costuma dar os pais, não a aldeia. Testado em 28/12/2026, com duas mulheres da mesma cidade paulista: um óbito levou à aldeia e a mais três gerações, e o outro deu os pais que faltavam. Dica de [pedronalis](https://github.com/pedronalis), no [PR 175](https://github.com/jotage0410/genealogia-brasil/pull/175).
 
 A [certidão de naturalização](https://www.gov.br/pt-br/servicos/obter-certidao-positiva-de-naturalizacao), positiva ou negativa, é do Ministério da Justiça e é grátis.
+
+### Italianos em São Paulo: achar pela mulher ou pelo filho no CISEI
+O [CISEI](https://www.ciseionline.it) é um centro de estudos de Gênova. Ele tem uma cópia dos dados da Hospedaria de Imigrantes de São Paulo. Serve quando você não sabe o nome do chefe da família: a lista do Museu da Imigração costuma mostrar só o chefe, e a do CISEI traz também crianças, cada uma com idade e data.
+
+1. Abra [ciseionline.it](https://www.ciseionline.it). Em **Archivio on line**, escreva o sobrenome em **Cognome** e, se quiser, o nome em **Nome**.
+2. Marque **Brasile** e clique em **Avvia la ricerca**.
+3. Leia a lista: nome, idade, data da viagem e lugar do registro. São 15 por página; **Successivi** passa para a próxima.
+4. Clique no ícone da coluna **Scheda**. A ficha traz o navio e, às vezes, a profissão e o grupo familiar.
+5. Com a data e o navio, ache a família na [matrícula da Hospedaria](https://www.museudaimigracao.org.br/acervo/registro-de-matricula) e confira na página do livro.
+
+**Exemplo inventado:** você só sabe que a avó Rita Imbuia chegou criança. No CISEI, "Imbuia" traz Rita, 4 anos, em 10/03/1895. No Museu, os Imbuia desse dia aparecem com o pai, Bento, chefe da família.
+
+**Quando engana:** o grupo familiar da ficha pode vir vazio ou só com o chefe. Muitos campos dizem "nd", sem dado, e o lugar de nascimento estava em branco nas fichas vistas. É transcrição, com nomes e idades mal lidos. O próprio site avisa que está em teste e que a ficha completa é para associados. Zero ali não prova que a pessoa não veio.
+
+Testado em 29/12/2026: um sobrenome italiano comum, com **Brasile** marcado, trouxe 2.586 nomes, entre eles crianças de 1 ano. Das duas fichas abertas na busca, uma tinha o grupo familiar vazio, e a outra, só o chefe. Dica de [jaopanes](https://github.com/jaopanes), no [PR 257](https://github.com/jotage0410/genealogia-brasil/pull/257).
 
 ## Lá fora
 

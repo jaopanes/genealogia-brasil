@@ -10,6 +10,7 @@ O nome mudou no caminho: Giovanni vira João, Schmidt vira Ximite. Faça a lista
 |---|---|
 | [Arquivo Nacional, entrada de estrangeiros](https://www.gov.br/pt-br/servicos/consultar-registros-de-entrada-de-estrangeiros-do-acervo-do-arquivo-nacional) | registros de 1875 a 1987, pelo [SIAN](https://sian.an.gov.br). A base do porto do Rio, 1875 a 1910, estava em manutenção em 26/12/2026 |
 | [Museu da Imigração, São Paulo](https://www.museudaimigracao.org.br/acervo/registro-de-matricula) | matrículas das hospedarias (a do Brás recebeu gente de 1887 em diante), com a página do livro em PDF, sem login, e listas de bordo de Santos. O endereço antigo, inci.org.br/acervodigital, não abria em 27/12/2026. Como usar: caminho 95 de [01-caminhos.md](01-caminhos.md) |
+| [CISEI, "Dal Porto al Mondo"](https://www.ciseionline.it), centro italiano de Gênova | italianos na Hospedaria de São Paulo, de 1887 ou 1888 a 1912. Grátis, sem login. A lista mostra **cada pessoa**, com idade e data, e não só o chefe. Como usar: [seção abaixo](#italianos-em-são-paulo-achar-pela-mulher-ou-pelo-filho-no-cisei) |
 | [Arquivo Público de Santa Catarina](https://acervo.arquivopublico.sc.gov.br) | índices de nomes de imigrantes em quatro volumes, de 1820 a 1933 |
 | [Joinville](https://www.joinville.sc.gov.br/wp-content/uploads/2016/06/Listas-de-imigrantes-de-Joinville-de-1851-a-1891-e-de-1897-a-1902.pdf) | listas de 1851 a 1891 e de 1897 a 1902, em PDF |
 | [Arquivo Público do Paraná](https://www.administracao.pr.gov.br/ArquivoPublico/Pagina/Registro-de-Imigrantes) | registro de imigrantes |
@@ -20,6 +21,21 @@ O nome mudou no caminho: Giovanni vira João, Schmidt vira Ximite. Faça a lista
 | [Vapores que chegaram ao Rio](https://imigracao.duobox.com.br/) | relação de navios de 1875 a 1964, feita por um pesquisador. **Em 27 e 28/12/2026 abria uma página vazia**, sem a lista. No lugar dela, procure as listas de passageiros no [SIAN](https://sian.an.gov.br). O Arquivo Nacional também pôs uma [amostra em planilha](https://www.gov.br/arquivonacional/pt-br/acesso-a-informacao/dados-abertos-2/bases-de-dados-abertos-pda-2022-2024/RVBNDS092023.csv/view), mas pequena: 863 linhas de 11 listas |
 
 **Cartões de imigração**, do [Rio, 1900 a 1980](https://www.familysearch.org/search/collection/1932363), e [de São Paulo, 1902 a 1980](https://www.familysearch.org/search/collection/2140223). O cartão traz nascimento, pais e às vezes foto, mas hoje quase não dá para ver. A busca abre e esconde quase todo mundo, e a imagem diz "Imagem com restrição" (visto em 27/12/2026). Segundo a [comunidade do site](https://community.familysearch.org/en/discussion/comment/611531/), é por causa das regras de dados pessoais do Brasil. **Zero ali não quer dizer que Giuseppe Jatobá não veio.** Não gaste tempo: siga pelas listas de passageiros e pela hospedaria.
+
+### Italianos em São Paulo: achar pela mulher ou pelo filho no CISEI
+O [CISEI](https://www.ciseionline.it) é um centro de estudos de Gênova. Ele tem uma cópia dos dados da Hospedaria de Imigrantes de São Paulo. Serve quando você não sabe o nome do chefe da família: a lista do Museu da Imigração costuma mostrar só o chefe, e a do CISEI traz também crianças, cada uma com idade e data.
+
+1. Abra [ciseionline.it](https://www.ciseionline.it). Em **Archivio on line**, escreva o sobrenome em **Cognome** e, se quiser, o nome em **Nome**.
+2. Marque **Brasile** e clique em **Avvia la ricerca**.
+3. Leia a lista: nome, idade, data da viagem e lugar do registro. São 15 por página; **Successivi** passa para a próxima.
+4. Clique no ícone da coluna **Scheda**. A ficha traz o navio e, às vezes, a profissão e o grupo familiar.
+5. Com a data e o navio, ache a família na [matrícula da Hospedaria](https://www.museudaimigracao.org.br/acervo/registro-de-matricula) e confira na página do livro.
+
+**Exemplo inventado:** você só sabe que a avó Rita Imbuia chegou criança. No CISEI, "Imbuia" traz Rita, 4 anos, em 10/03/1895. No Museu, os Imbuia desse dia aparecem com o pai, Bento, chefe da família.
+
+**Quando engana:** o grupo familiar da ficha pode vir vazio ou só com o chefe. Muitos campos dizem "nd", sem dado, e o lugar de nascimento estava em branco nas fichas vistas. É transcrição, com nomes e idades mal lidos. O próprio site avisa que está em teste e que a ficha completa é para associados. Zero ali não prova que a pessoa não veio.
+
+Testado em 29/12/2026: um sobrenome italiano comum, com **Brasile** marcado, trouxe 2.586 nomes, entre eles crianças de 1 ano. Das duas fichas abertas na busca, uma tinha o grupo familiar vazio, e a outra, só o chefe.
 
 Procure também: carteira de estrangeiro, processo de naturalização (SIAN), habilitação de casamento (às vezes traz a certidão do país de origem), sociedade de socorros mútuos, igreja luterana ou ortodoxa, sinagoga, jornal na língua da colônia.
 
